@@ -1,0 +1,16 @@
+<label class="flex flex-col font-semibold text-mauve-400 dark:"
+  >{{ label() }}
+
+  <input
+    [formField]="field()"
+    [type]="type()"
+    class="border bg-mauve-50 border-gray-300 outline-amber-600 rounded-md px-2 py-2"
+  />
+</label>
+@if (field()().touched() && field()().invalid()) {
+  <ul class="flex flex-col text-sm text-red-500">
+    @for (error of field()().errors(); track error) {
+      <li>{{ error.message }}</li>
+    }
+  </ul>
+}
