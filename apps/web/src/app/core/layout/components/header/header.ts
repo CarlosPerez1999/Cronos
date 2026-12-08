@@ -6,9 +6,9 @@ import { Component } from '@angular/core';
   styleUrl: './header.css',
   templateUrl: './header.html',
   host: {
-    'class': 'flex justify-center items-center w-full h-16 bg-emerald-500'
+    class: 'flex justify-between px-3 items-center w-full h-16 bg-mauve-800',
   },
 })
 export class Header {
-  protected title:string = "Cronos"
+  protected title: string = 'CRONOS';
 }
